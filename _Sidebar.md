@@ -4,3 +4,4 @@
 
 ## Proces
 * [Week 1](https://github.com/MarkvHeusden/hoe-fossielvrij-is-deze-laadpaal/wiki/Week-1)
+* [Week 2](https://github.com/MarkvHeusden/hoe-fossielvrij-is-deze-laadpaal/wiki/Week-2)
