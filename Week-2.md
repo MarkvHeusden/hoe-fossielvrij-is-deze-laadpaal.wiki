@@ -14,3 +14,9 @@ Halverwege de week hadden we een code review met Robert. Echter hadden we nog ni
 
 ## Samen werken
 Omdat onze projecten erg veel op elkaar leken, hebben we, (Zain en ik) in deze week besloten samen te werken aan 1 prototype. Dit doen we om te voorkomen dat we 2 bijna identieke prototypes opleveren, en in plaats daarvan 1 prototype van hogere kwaliteit op te leveren. In deze week gingen we dus ook even overleggen hoe we dit gaan aanpakken en wat onze verdeling wordt.
+
+## Design
+Ook zijn we begonnen aan een nieuw design. We hadden namelijk wat feedback gekregen tijdens de design review en besloten samen opnieuw te beginnen met een ontwerp. Hier gingen we deze feedback in verwerken en doordat we meer weten over de data die we binnenkrijgen kunnen we ook beter bepalen wat er in ons prototype komt.
+
+## Meeting
+Vrijdag hadden we weer een meeting ingepland. Hierin lieten we onze voortgang zien, stelde we vragen en bespraken we hoe we verder gingen. Ze waren erg tevreden over waar we tot nu toe waren. Wel waren ze benieuwd naar hoe wij ons allemaal gaan differentiëren van elkaar met de prototypes.
