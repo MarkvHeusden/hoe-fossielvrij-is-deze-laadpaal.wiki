@@ -8,6 +8,13 @@ Onze (mijn groepje en ik) concepten leken de eerste 2 weken best veel op elkaar.
 
 
 # Kennis van de vakken
+Tijdens deze meesterproef heb ik veel van de kennis uit voorgaande vakken gebruikt. Ook heb ik sommige dingen expres niet in ons prototype verwerkt. Ik zal per vak toelichten welke kennis ik erin heb verwerkt.
+
+## Web App From Scratch
+Web App From Scratch was ons eerste vak waar we leerde een single page web app te maken. Veel dingen die ik hier heb geleerd heb ik ook toegepast op de meesterproef. Denk aan het ontwerpen van een goede (en mooie) interface met de verschillende states, het werken met een API (in onze meesterproef hebben wij er 6(!) gebruikt) en het structureren van code in modules en in ons geval ook components. Dit vak is dus heel erg leerzaam geweest voor deze meesterproef.
+
+## CSS to the Rescue
+CSS to the Rescue heeft mij geholpen om CSS verder te ontdekken. In dit vak kwam ik erachter dat veel meer mogelijk is in alleen CSS dan ik dacht. Al deze dingen zijn mooi meegenomen op efficiëntere en betere CSS te schrijven, en dus ook voor deze meesterproef. Vooral bij onze CO2 visualisaties in ons meesterproef prototype kwam deze nieuw opgedane kennis goed van pas om zo animaties te kunnen maken.
 
 
 ## blij klant
