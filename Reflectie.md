@@ -16,5 +16,25 @@ Web App From Scratch was ons eerste vak waar we leerde een single page web app t
 ## CSS to the Rescue
 CSS to the Rescue heeft mij geholpen om CSS verder te ontdekken. In dit vak kwam ik erachter dat veel meer mogelijk is in alleen CSS dan ik dacht. Al deze dingen zijn mooi meegenomen op efficiëntere en betere CSS te schrijven, en dus ook voor deze meesterproef. Vooral bij onze CO2 visualisaties in ons meesterproef prototype kwam deze nieuw opgedane kennis goed van pas om zo animaties te kunnen maken.
 
+## Progressive Web Apps
+Bij Progressive Web Apps leerde we een server side rendered applicatie te maken met een Service Worker. Ook van dit vak heb ik veel dingen toegepast in onze meesterproef. Ons prototype is namelijk niet allen met Svelte, maar met SvelteKit gemaakt. Door middel van SvelteKit kun je een 
+server side rendered applicatie maken ipv client side rendered wanneer je alleen Svelte gebruikt. Ook hebben we verschillende performance tips meegenomen vanuit dit vak, waardoor we in lighthouse 100% scoren (zelf op de ge-deployde versie). Een service worker hebben we er bewust niet in verwerkt. We maken immers een prototype en geen eindproduct. De voordelen wegen in dit geval dus niet op tegen de tijd die we kwijt zijn aan het implementeren van een service worker.
 
-## blij klant
+## Browser Technologies
+Bij Browser Technologies leerde we over applicaties voor alle browsers te maken en gebruik te maken van progressive enhancement. Wij hebben in ons project hier rekening mee gehouden door bijvoorbeeld tijdens het compileren van de SCSS prefixes te laten toevoegen zoals je kunt zien hieronder:
+
+````css
+-webkit-transition: 1s;
+transition: 1s;
+````
+
+Hierdoor wordt de css ook nog begrepen door oudere browsers. Verder is onze applicatie ook progressive enhanced, je kunt namelijk de applicatie nog prima gebruiker zonder JavaScript. Enkel de QR scanner doet het dan niet meer.
+
+## Human Centered Design
+Tijdens Human Centered Design hebben we veel geleerd over Accessibility, Design Principles & User Needs. Een aantal dingen hebben we hiervan meegenomen voor het prototype. We hebben rekening gehouden met de Design Principles en hebben na gedacht over wat onze gebruikers nou precies willen. Accessibility hebben we minder op gefocust in onze applicatie. Dit komt omdat het een prototype is en we het voor de demonstratie niet waard vonden om de tijd die we hebben te focussen op het meer accessible maken.
+
+## Real-Time Web
+Als laatste hebben we het vak Real-Time Web. Bij Real-Time Web leerde we over sockets en het real-time maken van dat in je applicatie. In onze applicatie hebben we geen sockets toegepast. De data die we via de API's ophalen veranderd niet om de seconde of minuut, dus het was voor ons de keuze om deze data niet real-time te maken met sockets, maar hem alleen op te halen wanneer de gebruik hier om vraagt.
+
+# Blije klant
+Als laatste was het belangrijk om te zorgen voor een blije klant, in ons geval de opdrachtgevers GreenCaravan en de Voorhoede. Wij hebben dinsdag de eindpresentatie bij hun gegeven, waarna wij veel positieve feedback hebben ontvangen. Ze gaven aan weer nieuwe inzichten gekregen te hebben en zullen verder gaan aan de ontwikkeling van hun producten. Missie geslaagd dus.
